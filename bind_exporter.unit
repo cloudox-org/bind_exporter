@@ -1,7 +1,7 @@
 # -*- mode: conf -*-
 
 [Unit]
-Description=Prometheus exporter for Bind nameserver
+Description=Prometheus exporter for BIND name server metrics
 Documentation=https://github.com/prometheus-community/bind_exporter
 After=network.target
 

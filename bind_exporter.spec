@@ -4,8 +4,8 @@
 
 Name: bind_exporter
 Version: 0.8.0
-Release: 1%{?dist}
-Summary: Prometheus exporter for Bind nameserver
+Release: 2%{?dist}
+Summary: Prometheus exporter for BIND name server metrics
 License: ASL 2.0
 URL:     https://github.com/prometheus-community/bind_exporter
 
@@ -17,7 +17,7 @@ Source2: %{name}.default
 Requires(pre): shadow-utils
 
 %description
-Export BIND(named/dns) v9+ service metrics to Prometheus.
+Export BIND (named/DNS) v9+ service metrics to Prometheus.
 
 %prep
 %setup -q -n %{name}-%{version}.linux-amd64
@@ -54,5 +54,8 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Sat Apr 04 2026 Ivan Garcia <igarcia@cloudox.org> - 0.8.0
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.8.0-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Normalize spec summary and changelog
+* Sat Apr 04 2026 Ivan Garcia <igarcia@cloudox.org> - 0.8.0-1
 - Initial packaging for the 0.8.0 branch
